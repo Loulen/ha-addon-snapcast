@@ -7,7 +7,8 @@ RUN echo "@testing http://dl-cdn.alpinelinux.org/alpine/edge/testing" >> /etc/ap
         shairport-sync@testing \
         alsa-utils \
         jq \
-        bash
+        bash \
+        gettext
 
 COPY run.sh /run.sh
 COPY snapserver.conf.template /snapserver.conf.template

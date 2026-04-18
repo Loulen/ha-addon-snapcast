@@ -26,9 +26,9 @@ port = 1704
 
 %%SOURCES%%
 
-sampleformat = %%SAMPLEFORMAT%%
-codec = %%CODEC%%
-buffer = %%BUFFER%%
+sampleformat = ${SNAP_SAMPLEFORMAT}
+codec = ${SNAP_CODEC}
+buffer = ${SNAP_BUFFER}
 send_to_muted = false
 
 # Streaming client options ####################################################

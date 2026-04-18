@@ -2,6 +2,7 @@ name: SnapCast
 version: "0.1.0"
 slug: snapcast
 description: Multi-room audio with SnapCast server
+url: https://github.com/llenoir/ha-addon-snapcast
 arch:
   - aarch64
 startup: services

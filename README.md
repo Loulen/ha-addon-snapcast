@@ -6,7 +6,7 @@ Multi-room audio server for Home Assistant, powered by [SnapCast](https://github
 
 1. Go to **Settings** > **Add-ons** > **Add-on Store**
 2. Click **...** (top right) > **Repositories**
-3. Add: `https://github.com/llenoir/ha-addon-snapcast`
+3. Add: `https://github.com/Loulen/ha-addon-snapcast`
 4. Find **SnapCast** in the store and click **Install**
 
 ## Configuration
